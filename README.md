@@ -1,19 +1,4 @@
 ## welcome to my space ☕️
-
-<!--
-**ui-raquel/ui-raquel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <img width="100%" height=auto alt="github-cover" src="https://github.com/user-attachments/assets/5f983c8d-5e50-40f8-bb65-2c53548fe2cc" />
 
 ### about me 
@@ -50,7 +35,7 @@ i'm raquel! :) a master's student who loves both figma files and react component
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" title="Bootstrap" width="45" height="45"/>
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/styledcomponents/styledcomponents-original.svg" alt="styled components" title="Styled Components" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/styledcomponents/styledcomponents-original-wordmark.svg" alt="styled components" title="Styled Components" width="45" height="45"/>
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="php" title="PHP" width="45" height="45"/>
   &nbsp;
@@ -80,6 +65,15 @@ i'm raquel! :) a master's student who loves both figma files and react component
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="supabase" title="Supabase" width="45" height="45"/>
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" alt="swift" title="Swift" width="45" height="45"/>
+</p>
+
+### let's connect!
+<p align="left">
+  <a href="https://www.instagram.com/ui.raquel/">
+    Instagram
+  </a> | <a href="https://www.linkedin.com/in/raquelgneves/">
+    LinkedIn
+  </a>
 </p>
 
 ### cool stats!
